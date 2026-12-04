@@ -1,0 +1,55 @@
+/* ============================================================
+   FITUR TAMBAHAN: Suka, Simpan, Komentar, Bagikan
+   Memakai warna dan font yang sudah ada di style.css
+   ============================================================ */
+
+/* Tombol aksi di dalam jendela berita */
+.aksi-bar { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 6px 0 18px; padding: 10px 0; border-block: 1px solid var(--line); }
+.aksi-btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 13px; border: 1px solid var(--line); border-radius: 99px; background: transparent; color: var(--navy); font: 700 12px var(--font-sans); cursor: pointer; transition: background-color .2s, border-color .2s, color .2s; }
+.aksi-btn:hover { background: var(--yellow); border-color: var(--yellow); color: #0b2444; }
+.aksi-btn[aria-pressed="true"] { border-color: currentColor; }
+#aksi-suka[aria-pressed="true"] { color: #e0364b; }
+#aksi-simpan[aria-pressed="true"] { color: #b7791f; }
+.aksi-btn[aria-pressed="true"] svg { fill: currentColor; }
+.aksi-btn[aria-pressed="true"]:hover { color: #0b2444; }
+.aksi-jml { font-weight: 800; }
+.aksi-jml:empty { display: none; }
+.aksi-share { position: relative; }
+.aksi-menu { position: absolute; z-index: 5; top: calc(100% + 6px); left: 0; min-width: 200px; padding: 6px; background: var(--paper); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 10px 28px rgba(0, 0, 0, .22); }
+.aksi-menu[hidden] { display: none; }
+.aksi-menu-item { display: block; width: 100%; padding: 9px 12px; border: 0; border-radius: 6px; background: transparent; color: var(--ink); font: 600 13px var(--font-sans); text-align: left; cursor: pointer; }
+.aksi-menu-item:hover { background: var(--yellow); color: #0b2444; }
+.aksi-pesan { flex-basis: 100%; min-height: 1.2em; font-size: 12px; color: var(--muted); }
+.aksi-pesan:empty { display: none; }
+
+/* Komentar */
+.kom-box { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line); }
+.kom-judul { margin: 0 0 8px; font: 700 20px/1.2 var(--font-serif); color: var(--navy); }
+.kom-catatan { margin: 0 0 12px; font-size: 12px; color: var(--muted); }
+.kom-form { display: grid; gap: 8px; margin-bottom: 18px; }
+.kom-form input, .kom-form textarea { width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--ink); font: 500 14px var(--font-sans); }
+.kom-form textarea { min-height: 84px; resize: vertical; }
+.kom-form button { justify-self: start; padding: 9px 18px; border: 0; border-radius: 4px; background: var(--yellow); color: #0b2444; font: 800 13px var(--font-sans); cursor: pointer; }
+.kom-item { padding: 12px 0; border-top: 1px solid var(--line); }
+.kom-meta { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; font-size: 12px; color: var(--muted); }
+.kom-meta b { color: var(--navy); font-size: 13px; }
+.kom-teks { margin: 4px 0 0; font-size: 14px; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.kom-hapus { margin-left: auto; border: 0; background: transparent; color: var(--muted); font: 600 12px var(--font-sans); text-decoration: underline; cursor: pointer; }
+.kom-kosong { font-size: 13px; color: var(--muted); }
+
+/* Tombol "Tersimpan" di header */
+.simpan-toggle { position: relative; width: 38px; height: 36px; display: grid; place-items: center; border: 0; border-left: 1px solid var(--line); background: transparent; color: var(--navy); cursor: pointer; }
+.simpan-badge { position: absolute; top: 1px; right: 3px; min-width: 16px; height: 16px; padding: 0 4px; border-radius: 99px; background: var(--red); color: #fff; font: 800 10px/16px var(--font-sans); text-align: center; }
+.simpan-badge[hidden] { display: none; }
+
+/* Daftar artikel tersimpan */
+.simpan-item { display: flex; align-items: center; gap: 10px; padding: 12px 0; border-top: 1px solid var(--line); }
+.simpan-buka { display: flex; flex: 1; min-width: 0; align-items: center; gap: 12px; padding: 0; border: 0; background: transparent; color: inherit; text-align: left; cursor: pointer; }
+.simpan-buka img { flex: none; width: 78px; height: 58px; object-fit: cover; border-radius: 4px; background: var(--chip); }
+.simpan-teks { display: grid; gap: 2px; min-width: 0; }
+.simpan-teks strong { font: 700 15px/1.3 var(--font-serif); color: var(--navy); }
+.simpan-buka:hover strong { text-decoration: underline; }
+
+@media (max-width: 480px) {
+  .aksi-btn { padding: 7px 11px; }
+}

@@ -1,0 +1,26 @@
+POPNESIA 10 — FITUR TAMBAHAN
+============================
+File baru: fitur.js dan fitur.css (sudah disambungkan di index.html lewat dua baris).
+File lain (script.js dan style.css) sama persis dengan popnesia 9.
+
+1. SUKA     : tombol hati di dalam artikel. Pilihan tersimpan di browser pembaca.
+              Agar jumlah suka tampil untuk SEMUA pembaca, isi VIEWS_WORKSPACE di script.js
+              dengan nama workspace CounterAPI (counterapi.dev), sama seperti jumlah pembaca.
+2. SIMPAN   : tombol penanda di dalam artikel. Daftar artikel tersimpan dibuka lewat ikon penanda
+              di bagian atas halaman (di sebelah tombol mode gelap).
+3. KOMENTAR : kotak komentar di bagian bawah artikel. Selama pengaturan Giscus masih kosong,
+              komentar hanya tersimpan di browser yang menulisnya.
+              Agar komentar tampil untuk SEMUA pembaca: siapkan di https://giscus.app lalu isi
+              empat kolom GISCUS (repo, repoId, category, categoryId) di bagian atas fitur.js.
+4. BAGIKAN  : WhatsApp, Facebook, X, Telegram, Salin tautan (dan menu bagikan HP bila tersedia).
+              Tautan yang dibagikan membuka artikel yang sama (alamat#artikel-nama).
+              Tautan baru berfungsi untuk orang lain setelah website tayang di internet (Netlify).
+
+FOTO
+====
+Semua foto ada di folder images/. Tiga artikel buatan Anda sendiri tidak punya sumber foto dari
+saya, jadi salin foto aslinya dari folder images lama Anda ke folder images yang baru ini:
+  - uang-palsu-rp980-juta-diduga-untuk-biayai-demonstrasi-di-jakarta-pemilik-dijanjikan-imbalan-rp300-juta.jpg
+  - laut-bercerita-duka-yang-tertinggal-harapan-yang-terus-menyala.jpg
+  - gerindra-pecat-tiga-anggota-DPRD-terjerat-narkoba-ungkap-dugaan-polisi-minta-uang.jpg
+Sebelum disalin, tiga artikel itu memakai foto pengganti otomatis.

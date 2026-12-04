@@ -17,11 +17,263 @@
 //   utama       : true = tampil sebagai berita utama (hanya satu berita)
 //   populer     : true = masuk daftar Terpopuler (maksimal 3 yang tampil)
 //   isi         : daftar paragraf, tiap paragraf diapit tanda kutip
-//   sumber      : daftar sumber berita (boleh kosong [])
+//   sumber      : daftar sumber berita (boleh kosong []).
 // Catatan: bila ada tanda kutip " di dalam teks, tulis sebagai \"
 // ============================================================
 const ARTIKEL = [
-    {
+  {
+    "id": "bullying-bukan-candaan-lingkungan-remaja",
+    "kategori": "Editorial",
+    "judul": "Bullying Bukan Candaan, Ketika Lingkungan Remaja Kehilangan Rasa Kemanusiaan",
+    "ringkasan": "Perundungan bukan candaan; sekolah, keluarga, dan masyarakat perlu menumbuhkan empati agar kekerasan tidak dinormalisasi di lingkungan remaja.",
+    "kataKunci": [
+      "editorial",
+      "bullying",
+      "perundungan remaja",
+      "kekerasan",
+      "empati",
+      "lingkungan sekolah"
+    ],
+    "penulis": "Tathita Nathania Wijaya",
+    "tanggal": "2026-12-04",
+    "foto": "images/bullying-bukan-candaan-lingkungan-remaja.jpg",
+    "kreditFoto": "Jurnal Adhikari",
+    "isi": [
+      "Kasus perundungan di kalangan remaja kembali menjadi perhatian publik setelah meninggalnya Silva Nur Intania Putri (17), siswi SMA di Kota Malang, yang diduga menjadi korban kekerasan oleh sejumlah remaja. Peristiwa ini melibatkan seorang siswi berinisial CAN atau Chelsea bersama beberapa remaja lainnya. Kejadian tersebut menjadi gambaran nyata bahwa tindakan perundungan bukan lagi persoalan sederhana yang bisa dianggap sebagai bagian dari kenakalan remaja.",
+      "Berdasarkan pemberitaan detikJatim pada 28 November 2026, polisi telah menetapkan empat anak yang berhadapan dengan hukum dalam kasus pengeroyokan tersebut. Peristiwa ini juga menjadi semakin memprihatinkan setelah muncul informasi mengenai dugaan tindakan perundungan lain yang melibatkan salah satu tersangka. Bahkan, pada 1 Desember 2026, Okezone memberitakan bahwa polisi menemukan dua laporan lain terkait dugaan perundungan terhadap korban berbeda.",
+      "Fenomena ini memperlihatkan bahwa bullying masih menjadi persoalan serius di lingkungan pergaulan remaja. Sayangnya, tindakan seperti mengejek, mempermalukan, mengintimidasi, hingga melakukan kekerasan fisik sering kali dianggap sebagai bentuk bercanda atau cara menunjukkan keberanian di hadapan teman sebaya. Padahal, tindakan tersebut dapat meninggalkan dampak psikologis yang mendalam, bahkan berujung pada hilangnya nyawa seseorang.",
+      "Hal yang perlu menjadi perhatian adalah bagaimana lingkungan sekitar terkadang gagal mengenali tanda-tanda perundungan sejak awal. Sekolah seharusnya tidak hanya menjadi tempat untuk mengejar prestasi akademik, tetapi juga menjadi ruang aman bagi setiap siswa. Ketika tindakan perundungan terjadi berulang kali, hal tersebut menunjukkan bahwa pencegahan dan pengawasan belum berjalan sebagaimana mestinya.",
+      "Selain sekolah, keluarga juga memiliki peran penting dalam membentuk karakter anak. Pendidikan mengenai empati, rasa hormat, dan tanggung jawab perlu ditanamkan sejak dini. Orang tua tidak cukup hanya mengetahui nilai akademik atau aktivitas anak di luar rumah, tetapi juga perlu memahami bagaimana anak berinteraksi dengan lingkungan pertemanannya.",
+      "Di sisi lain, masyarakat juga perlu berhenti menganggap bullying sebagai persoalan sepele. Tidak seharusnya penderitaan seseorang dijadikan bahan hiburan, apalagi direkam dan disebarluaskan melalui media sosial. Perlu ada keberanian untuk melaporkan tindakan perundungan, bukan justru diam atau ikut menertawakannya.",
+      "Kasus yang menimpa Silva seharusnya menjadi peringatan bagi semua pihak bahwa kekerasan tidak boleh dinormalisasi dalam kehidupan remaja. Penanganan bullying tidak cukup hanya dengan memberikan hukuman setelah korban berjatuhan. Pencegahan, pengawasan, pendidikan karakter, serta keberpihakan terhadap korban harus menjadi perhatian utama.",
+      "Pada akhirnya, sekolah seharusnya menjadi tempat seseorang merasa aman untuk belajar dan bertumbuh, bukan tempat yang justru menghadirkan ketakutan. Jangan sampai tindakan merendahkan orang lain dianggap sebagai sesuatu yang biasa hanya karena dilakukan atas nama pertemanan atau candaan. Sebab, tidak ada satu pun alasan yang dapat membenarkan tindakan kekerasan terhadap sesama manusia."
+    ],
+    "sumber": []
+  },
+  {
+    "id": "ump-jabar-2027-naik-29-44-persen",
+    "kategori": "Ekonomi",
+    "judul": "UMP Jabar 2027 Naik 29,44 Persen Menjadi Rp3 Juta",
+    "ringkasan": "Pemerintah Provinsi Jawa Barat menetapkan UMP 2027 sebesar Rp3 juta dengan formula Kebutuhan Hidup Layak, naik 29,44 persen.",
+    "kataKunci": [
+      "UMP Jawa Barat 2027",
+      "kenaikan upah minimum",
+      "Dedi Mulyadi",
+      "Kebutuhan Hidup Layak (KHL)",
+      "pengamat ekonomi",
+      "PHK",
+      "UMK Jawa Barat"
+    ],
+    "penulis": "Nisa Koswara",
+    "tanggal": "2026-12-01",
+    "foto": "images/ump-jabar-2027-naik-29-44-persen.jpg",
+    "kreditFoto": "pixabay.com",
+    "populer": true,
+    "isi": [
+      "BANDUNG - Pemerintah Provinsi Jawa Barat menetapkan Upah Minimum Provinsi (UMP) 2027 sebesar Rp3 juta. Kebijakan yang diumumkan Gubernur Jawa Barat Dedi Mulyadi pada Sabtu (21/11/2026) tersebut mengalami kenaikan sebesar 29,44 persen atau bertambah Rp682.399 dibandingkan UMP 2026.",
+      "Dilansir dari CNN Indonesia, penetapan UMP tersebut menggunakan formula Kebutuhan Hidup Layak (KHL) berdasarkan Undang-Undang Nomor 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan. Perhitungan dilakukan dengan mengalikan KHL Provinsi Jawa Barat sebesar Rp4.248.132 dengan 70 persen, sehingga menghasilkan Rp2.973.692,4 yang kemudian dibulatkan menjadi Rp3 juta.",
+      "Gubernur Jawa Barat Dedi Mulyadi menyebut kebijakan tersebut sebagai jalan tengah untuk menjaga keseimbangan antara kesejahteraan pekerja dan kemampuan perusahaan.",
+      "\"UMP Jabar 2027 mempertimbangkan keseimbangan antara kepentingan pekerja/buruh yang ingin meningkatkan kesejahteraan dan kemampuan perusahaan,\" kata Dedi, dikutip dari detikJabar.",
+      "Namun, kenaikan tersebut turut mendapat perhatian dari pengamat ekonomi Universitas Pasundan, Acuviarta Kartabi. Dilansir dari detikJabar, ia menilai penetapan kenaikan UMP tersebut cenderung bersifat politis dan populis karena parameter pertimbangannya dinilai belum jelas.",
+      "Acuviarta juga mengingatkan adanya potensi persoalan bagi daerah yang sebelumnya memiliki Upah Minimum Kabupaten/Kota (UMK) di bawah Rp3 juta. Menurutnya, perusahaan yang tidak mampu memenuhi ketentuan upah minimum berpotensi melakukan pemutusan hubungan kerja (PHK) atau memindahkan kegiatan usahanya ke luar Jawa Barat.",
+      "Di sisi lain, kebijakan ini diharapkan dapat memperkecil kesenjangan upah antardaerah, khususnya wilayah yang memiliki tingkat upah minimum relatif rendah. Pasalnya, pada 2026 UMK tertinggi di Jawa Barat berada di Kota Bekasi sebesar Rp5,9 juta, sedangkan terendah tercatat di Kota Banjar sebesar Rp2,33 juta.",
+      "Setelah penetapan UMP 2027, Pemerintah Provinsi Jawa Barat akan melanjutkan pembahasan Upah Minimum Sektoral Provinsi (UMSP), Upah Minimum Kabupaten/Kota (UMK), serta Upah Minimum Sektoral Kabupaten/Kota (UMSK)."
+    ],
+    "sumber": []
+  },
+  {
+    "id": "fpci-uin-bandung-cifp-2026",
+    "kategori": "Pendidikan",
+    "judul": "FPCI Chapter UIN Bandung Kirim 100 Lebih Delegasi dalam CIFP 2026, Perluas Wawasan Diplomasi Internasional",
+    "ringkasan": "FPCI Chapter UIN Bandung mengirim lebih dari 100 delegasi mengikuti CIFP 2026 untuk memperluas wawasan diplomasi internasional.",
+    "kataKunci": [
+      "FPCI",
+      "UIN Bandung",
+      "CIFP 2026",
+      "diplomasi",
+      "hubungan internasional",
+      "delegasi mahasiswa"
+    ],
+    "penulis": "Itsna Nursofiatun Ni’mah",
+    "tanggal": "2026-11-30",
+    "foto": "images/fpci-uin-bandung-cifp-2026.jpg",
+    "kreditFoto": "Dokumentasi Pribadi",
+    "isi": [
+      "Bandung – Foreign Policy Community of Indonesia (FPCI) Chapter Universitas Islam Negeri (UIN) Sunan Gunung Djati Bandung mengirimkan lebih dari 100 delegasi untuk mengikuti Conference on Indonesian Foreign Policy (CIFP) 2026 di Kota Kasablanka, Jakarta. Keikutsertaan tersebut menjadi upaya memperluas wawasan mahasiswa mengenai diplomasi, hubungan internasional, dan geopolitik global.",
+      "Delegasi UIN Bandung berasal dari berbagai fakultas dan program studi, di antaranya Ilmu Politik, Administrasi Publik, Sosiologi, Ilmu Hukum, dan Jurnalistik. Melalui kegiatan ini, mahasiswa diberikan kesempatan untuk mengenal lebih jauh persoalan internasional serta melihat bagaimana diplomasi dijalankan dalam hubungan antarnegara.",
+      "Vice President FPCI Chapter UIN Bandung, Indriyani atau yang akrab disapa Iin, menjelaskan bahwa keikutsertaan tersebut dilatarbelakangi oleh keinginan untuk memperluas wawasan mahasiswa terhadap isu-isu internasional. Menurutnya, CIFP menjadi salah satu kesempatan bagi mahasiswa UIN Bandung untuk mempelajari hubungan internasional meskipun kampus belum memiliki program studi Hubungan Internasional (HI).",
+      "“Intinya, kami ingin memperkenalkan bahwa mahasiswa UIN Bandung tetap bisa belajar dan mendalami hubungan internasional melalui kegiatan CIFP ini meskipun kampus kami tidak memiliki jurusan HI,” ujar Iin saat diwawancarai (29/11/26).",
+      "Dalam proses perekrutan, FPCI Chapter UIN Bandung membuka pendaftaran melalui Google Form dengan kuota sekitar 100 peserta. Selain pendaftaran umum, beberapa program studi juga mengirimkan perwakilan melalui himpunan mahasiswa masing-masing. Namun, keterbatasan kuota membuat belum seluruh program studi dan fakultas dapat terakomodasi.",
+      "Ketua Koordinator Delegasi UIN Bandung, Bintang, mengatakan bahwa keikutsertaan mahasiswa dalam CIFP 2026 bertujuan memberikan ruang dan pengalaman baru, khususnya dalam memahami diplomasi serta geopolitik internasional. Ia menjelaskan bahwa kesempatan tersebut sengaja dibuka bagi mahasiswa dari berbagai program studi agar pembahasan mengenai isu internasional tidak hanya terpusat pada satu bidang keilmuan.",
+      "“Daripada terlalu terpusat ke satu arah, lebih baik terbuka untuk umum,” ujar Bintang saat diwawancarai (29/11/26).",
+      "Sebelum keberangkatan, panitia melakukan berbagai persiapan, mulai dari pendataan peserta, proses seleksi, hingga pelaksanaan technical meeting. Pertemuan tersebut membahas teknis keberangkatan, rangkaian kegiatan, hingga kepulangan delegasi agar seluruh peserta memahami alur kegiatan.",
+      "Meski demikian, proses persiapan menghadapi sejumlah tantangan, terutama dalam komunikasi, pembagian kuota, dan koordinasi peserta. Bintang mengungkapkan bahwa mekanisme pemilihan delegasi masih perlu dievaluasi karena belum menjangkau seluruh mahasiswa secara merata. Selain itu, keterbatasan waktu panitia juga menjadi kendala dalam melakukan koordinasi.",
+      "Dari sisi dukungan kampus, UIN Bandung memberikan kemudahan dalam proses administrasi dan perizinan kegiatan. Pihak kampus juga membantu menyediakan area keberangkatan dan kepulangan bus, termasuk koordinasi dengan petugas keamanan untuk menjaga kendaraan milik delegasi selama kegiatan berlangsung. Sementara itu, subsidi anggaran bus dibantu oleh pihak FPCI pusat.",
+      "Pengalaman mengikuti CIFP 2026 juga dirasakan langsung oleh salah satu peserta delegasi, Ivania Karen. Ia mengaku tertarik mengikuti kegiatan tersebut karena ingin mendapatkan wawasan baru mengenai diplomasi antarnegara, isu global, dan lingkungan. Menurutnya, kehadiran para diplomat serta perwakilan asing memberikan pengalaman tersendiri dalam memahami hubungan diplomatik Indonesia dengan negara lain.",
+      "“Pengetahuan atau pengalaman baru yang didapatkan itu lebih ke ternyata diplomasi Indonesia itu sebaik itu,” tutur Karen saat diwawancarai (29/11/26).",
+      "Karen juga menilai CIFP 2026 memberikan manfaat bagi mahasiswa UIN Bandung untuk memperluas relasi dan mengenal isu internasional dari berbagai perspektif. Ia melihat kegiatan tersebut sebagai kesempatan bagi mahasiswa untuk memahami pentingnya menjaga hubungan antarnegara serta peran generasi muda dalam melanjutkan diplomasi.",
+      "Meski demikian, banyaknya peserta yang hadir menjadi tantangan tersendiri selama kegiatan berlangsung. Karen mengungkapkan bahwa kondisi lokasi yang ramai membuat peserta harus menunggu cukup lama saat memasuki area acara. Namun, menurutnya, panitia tetap membantu mengarahkan peserta sehingga mereka tidak kesulitan menemukan lokasi kegiatan.",
+      "Lebih lanjut, Bintang berharap pengalaman yang diperoleh melalui CIFP dapat memberikan pemahaman baru bagi mahasiswa mengenai geopolitik, hubungan internasional, dan diplomasi. Ia juga berharap FPCI Chapter UIN Bandung semakin dikenal di lingkungan kampus sehingga dapat menjangkau lebih banyak mahasiswa pada kegiatan berikutnya.",
+      "Senada dengan hal tersebut, Iin berharap para delegasi tidak hanya membawa pulang pengalaman, tetapi juga membagikan pengetahuan yang diperoleh kepada lingkungan sekitarnya. Ia menginginkan semakin banyak mahasiswa UIN Bandung yang tertarik mempelajari isu internasional dan bergabung dalam kegiatan FPCI Chapter UIN Bandung.",
+      "Melalui partisipasi dalam CIFP 2026, FPCI Chapter UIN Bandung berharap dapat membuka kesempatan lebih luas bagi mahasiswa untuk mengenal dinamika internasional, meningkatkan kesadaran global, serta memahami pentingnya diplomasi dalam menjaga hubungan antarnegara."
+    ],
+    "sumber": []
+  },
+  {
+    "id": "editorial-sampah-tanggung-jawab-bersama",
+    "kategori": "Editorial",
+    "judul": "Sampah Bukan Sekadar Masalah Kebersihan, tetapi Tanggung Jawab Bersama",
+    "ringkasan": "Persoalan sampah bukan hanya urusan petugas kebersihan; menjaga lingkungan membutuhkan kesadaran dan tanggung jawab bersama.",
+    "kataKunci": [
+      "editorial",
+      "sampah",
+      "kebersihan lingkungan",
+      "tanggung jawab bersama",
+      "Kementerian Lingkungan Hidup"
+    ],
+    "penulis": "Thatitha Nathania Wijaya",
+    "tanggal": "2026-12-01",
+    "foto": "images/editorial-sampah-tanggung-jawab-bersama.jpg",
+    "kreditFoto": "Pinterest",
+    "isi": [
+      "Persoalan sampah masih menjadi salah satu masalah lingkungan yang belum terselesaikan hingga saat ini. Tumpukan sampah di pinggir jalan, saluran air, hingga tempat-tempat umum seolah menjadi pemandangan yang biasa ditemukan dalam kehidupan sehari-hari. Padahal, kondisi tersebut menunjukkan bahwa kesadaran masyarakat terhadap pentingnya menjaga lingkungan masih perlu ditingkatkan.",
+      "Di lansir dari Kementrian Lingkungan Hidup, persoalan sampah sering kali hanya dianggap sebagai tanggung jawab petugas kebersihan atau pemerintah. Masyarakat cenderung mengabaikan kebiasaan membuang sampah sembarangan tanpa memikirkan dampak yang akan ditimbulkan. Padahal, menjaga kebersihan lingkungan merupakan tanggung jawab seluruh lapisan masyarakat, bukan hanya pihak tertentu.",
+      "Dampak dari permasalahan sampah tidak bisa dianggap sepele. Sampah yang menumpuk dapat menyumbat saluran air, menimbulkan bau tidak sedap, menjadi sumber penyakit, bahkan meningkatkan risiko terjadinya banjir ketika musim hujan tiba. Ironisnya, meskipun dampak tersebut sudah sering dirasakan, kebiasaan membuang sampah sembarangan masih sulit dihilangkan.",
+      "Pemerintah sebenarnya telah melakukan berbagai upaya, mulai dari menyediakan tempat sampah, mengadakan kegiatan kerja bakti, hingga mengampanyekan pengurangan penggunaan plastik. Namun, berbagai program tersebut tidak akan berjalan maksimal apabila tidak diikuti dengan perubahan perilaku masyarakat. Fasilitas yang tersedia akan menjadi sia-sia jika masyarakat masih memiliki kebiasaan membuang sampah tanpa memperhatikan lingkungan sekitar.",
+      "Oleh karena itu, diperlukan kesadaran yang dimulai dari hal-hal sederhana, seperti membuang sampah pada tempatnya, memilah sampah organik dan anorganik, serta mengurangi penggunaan plastik sekali pakai. Selain itu, pendidikan mengenai kepedulian lingkungan juga perlu ditanamkan sejak dini agar kebiasaan menjaga kebersihan dapat menjadi bagian dari kehidupan sehari-hari.",
+      "Pada akhirnya, lingkungan yang bersih tidak hanya tercipta melalui kebijakan pemerintah, tetapi juga melalui kepedulian setiap individu. Jangan sampai masyarakat baru menyadari pentingnya menjaga lingkungan setelah bencana dan berbagai permasalahan muncul. Sebab, menjaga lingkungan bukan sekadar kewajiban, melainkan bentuk tanggung jawab kita terhadap kehidupan bersama."
+    ],
+    "sumber": []
+  },
+  {
+    "id": "prabowo-serahkan-dua-calon-wakil-presiden",
+    "kategori": "Politik",
+    "judul": "Prabowo Serahkan Dua Nama Calon Wakil Presiden ke MPR",
+    "ringkasan": "Presiden Prabowo Subianto menyerahkan dua nama calon Wakil Presiden kepada MPR, dan sidang paripurna pemilihan dijadwalkan 11 Desember 2026.",
+    "kataKunci": [
+      "Berita Politik",
+      "Prabowo Subianto",
+      "MPR RI",
+      "Calon Wakil Presiden",
+      "Politik Indonesia",
+      "detikNews"
+    ],
+    "penulis": "Raihan Brataxenna",
+    "tanggal": "2026-11-23",
+    "foto": "images/prabowo-serahkan-dua-calon-wakil-presiden.jpg",
+    "kreditFoto": "detikFoto",
+    "populer": true,
+    "isi": [
+      "JAKARTA – Presiden Prabowo Subianto resmi menyerahkan dua nama calon Wakil Presiden Republik Indonesia kepada Majelis Permusyawaratan Rakyat (MPR) pada Senin (23/11/2026). Penyerahan tersebut dilakukan di Gedung MPR, Jakarta, untuk mengisi kekosongan jabatan Wakil Presiden.",
+      "Dikutip dari detikNews, dua nama yang diusulkan Prabowo adalah Andi Amran Sulaiman, Menteri Pertanian, dan Sugiono, Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan. Kedua nama tersebut selanjutnya akan menjalani proses verifikasi oleh MPR sebelum dipilih melalui sidang paripurna.",
+      "Ketua MPR Ahmad Muzani mengatakan, setelah menerima usulan dari Presiden, tim verifikasi MPR akan segera melakukan rapat untuk mempersiapkan pemeriksaan terhadap kedua calon.",
+      "\"Setelah nama ini masuk, maka tim verifikasi yang dibentuk oleh MPR akan segera melakukan pekerjaan dan sore ini juga akan melakukan rapat mempersiapkan verifikasi atas dua calon wakil presiden tersebut,\" kata Ahmad Muzani, dikutip dari detikNews.",
+      "Proses pengisian jabatan Wakil Presiden tersebut dilakukan sesuai dengan ketentuan konstitusi dan peraturan yang berlaku. MPR memiliki tugas untuk memproses usulan calon, termasuk melakukan verifikasi persyaratan sebelum menentukan Wakil Presiden yang akan mengisi sisa masa jabatan 2024–2029.",
+      "Sidang paripurna pemilihan Wakil Presiden dijadwalkan berlangsung pada 11 Desember 2026. Sebelum pelaksanaan sidang, kedua calon akan menjalani tahapan verifikasi administrasi dan pemeriksaan kesehatan sebagai bagian dari proses pemilihan.",
+      "Penyerahan dua nama calon Wakil Presiden ini menjadi salah satu perkembangan politik nasional yang mendapat perhatian publik. Keputusan akhir nantinya akan ditentukan melalui mekanisme pemilihan oleh MPR sesuai dengan ketentuan yang berlaku."
+    ],
+    "sumber": [
+      "Sumber: detikNews, Senin 23 November 2026."
+    ]
+  },
+  {
+    "id": "marc-marquez-resmi-pensiun",
+    "kategori": "Olahraga",
+    "judul": "Marc Márquez Resmi Pensiun Setelah Raih Gelar Juara Dunia MotoGP 2026",
+    "ringkasan": "Marc Márquez mengumumkan pensiun dari MotoGP setelah memastikan gelar juara dunia 2026 dan finis kedua pada balapan terakhirnya di Valencia.",
+    "kataKunci": [
+      "Marc Márquez",
+      "MotoGP 2026",
+      "Pensiun Marc Márquez",
+      "Juara Dunia MotoGP",
+      "Ducati Lenovo Team"
+    ],
+    "penulis": "Rio Valent Fadilah",
+    "tanggal": "2026-11-29",
+    "foto": "images/marc-marquez-resmi-pensiun.jpg",
+    "kreditFoto": "autohebdof1",
+    "populer": true,
+    "isi": [
+      "Bandung – Pembalap Ducati Lenovo Team, Marc Márquez, resmi mengumumkan keputusan pensiun dari ajang MotoGP setelah berhasil meraih gelar juara dunia musim 2026. Pengumuman tersebut disampaikan pada Jumat (27/11/2026), menjelang Grand Prix Valencia yang menjadi balapan terakhirnya di kompetisi tersebut.",
+      "Dikutip dari TNT Sports, Márquez mengungkapkan bahwa keputusan pensiun sebenarnya telah dipertimbangkan sejak Grand Prix Jepang di Motegi. Ia memutuskan untuk mengakhiri kariernya setelah mempertimbangkan kondisi fisik dan berbagai cedera yang dialaminya selama beberapa musim terakhir.",
+      "Dalam konferensi pers di Sirkuit Ricardo Tormo, Valencia, Márquez menjelaskan alasan di balik keputusannya. Ia mengungkapkan bahwa kondisi fisiknya sepanjang musim 2026 menjadi salah satu pertimbangan utama.",
+      "\"Alasan saya pensiun? Saya rasa terkadang kita tidak membutuhkan alasan tertentu. Terkadang kita hanya perlu memahami situasi. Dan memang benar, situasi tahun ini sudah berada pada batasnya,\" ujar Márquez, dikutip dari TNT Sports (27/11/2026).",
+      "Keputusan tersebut diumumkan setelah Márquez memastikan gelar juara dunia MotoGP 2026 pada Grand Prix Portugal. Gelar ini menjadi gelar kedelapannya di kelas utama sekaligus menyamai rekor Giacomo Agostini. Secara keseluruhan, Márquez telah mengoleksi sepuluh gelar juara dunia dari seluruh kelas Grand Prix.",
+      "Pada balapan terakhirnya di Grand Prix Valencia, Minggu (29/11/2026), Márquez berhasil finis di posisi kedua. Ia sempat memimpin jalannya balapan sebelum akhirnya disalip Raúl Fernández yang keluar sebagai pemenang. Sementara itu, Pedro Acosta berhasil mengamankan posisi ketiga.",
+      "Setelah menyelesaikan balapan terakhirnya, Márquez menyampaikan rasa terima kasih kepada seluruh pihak yang telah menjadi bagian dari perjalanan kariernya di MotoGP.",
+      "\"Saya menikmati balapan terakhir ini, saya tersenyum di balik helm. Pada satu titik saya berpikir mungkin kemenangan itu bisa diraih, dan saya mencoba segalanya,\" ujar Márquez, dikutip dari Crash.net (29/11/2026).",
+      "Pensiunnya Marc Márquez menjadi penutup perjalanan panjang salah satu pembalap paling berprestasi dalam sejarah MotoGP. Ia meninggalkan kompetisi dengan delapan gelar juara dunia kelas utama dan sepuluh gelar dari seluruh kelas Grand Prix. Keputusannya sekaligus menandai berakhirnya perjalanan seorang pembalap yang telah memberikan banyak catatan penting bagi dunia balap motor."
+    ],
+    "sumber": []
+  },
+  {
+    "id": "esdm-lomba-jurnalistik-fotografi-2026",
+    "kategori": "Feature",
+    "judul": "ESDM Ajak Jurnalis dan Fotografer Ceritakan Potensi Energi Indonesia",
+    "ringkasan": "Kementerian ESDM membuka lomba karya jurnalistik dan fotografi untuk mengangkat cerita potensi energi dan mineral Indonesia.",
+    "kataKunci": [
+      "Kementerian ESDM",
+      "Lomba Jurnalistik dan Fotografi 2026",
+      "Energi dan Mineral",
+      "Kedaulatan Energi",
+      "Karya Jurnalistik",
+      "Fotografi",
+      "Kecerdasan Buatan (AI)"
+    ],
+    "penulis": "Nisa Koswara",
+    "tanggal": "2026-11-12",
+    "foto": "images/esdm-lomba-jurnalistik-fotografi-2026.jpg",
+    "kreditFoto": "CNN Indonesia",
+    "isi": [
+      "JAKARTA - Energi dan mineral menjadi bagian yang tidak terpisahkan dari kehidupan masyarakat. Mulai dari listrik yang menerangi rumah hingga bahan bakar yang menggerakkan kendaraan, semuanya menunjukkan pentingnya sumber daya tersebut. Namun, di balik pemanfaatannya, terdapat berbagai cerita mengenai pengelolaan energi dan mineral yang perlu diketahui masyarakat.",
+      "Untuk mengangkat cerita tersebut, Kementerian Energi dan Sumber Daya Mineral (ESDM) membuka Lomba Karya Jurnalistik dan Fotografi 2026. Kompetisi bertema \"Menjaga Kedaulatan Energi dan Mineral di Tengah Tantangan Global\" ini mengajak jurnalis, fotografer, pelajar, hingga mahasiswa dari seluruh Indonesia untuk menghasilkan karya informatif.",
+      "Dilansir dari CNN Indonesia, Kepala Biro Komunikasi, Layanan Informasi Publik, dan Kerja Sama Kementerian ESDM, Gita Lestari, menyampaikan bahwa energi dan mineral memiliki keterkaitan erat dengan kehidupan masyarakat.",
+      "\"Energi dan mineral hadir dalam keseharian kita: dalam listrik yang menerangi rumah, bahan bakar yang menggerakkan kendaraan, hingga sumber daya yang menopang industri dan lapangan kerja,\" ujarnya dalam keterangan tertulis, Kamis (12/11/2026).",
+      "Kompetisi ini menghadirkan lima kategori perlombaan, yakni jurnalistik cetak dan daring kategori hard news dan feature, jurnalistik televisi kategori hard news dan feature, serta fotografi. Setiap kategori menyediakan tiga penghargaan dengan hadiah Rp12 juta untuk Terbaik I, Rp7,5 juta untuk Terbaik II, dan Rp5 juta untuk Terbaik III. Total hadiah yang disiapkan mencapai Rp122,5 juta sebelum pajak.",
+      "Dilansir dari detikFinance, kompetisi fotografi juga memiliki ketentuan khusus terkait keaslian karya. Peserta dilarang menggunakan foto hasil kecerdasan buatan atau artificial intelligence (AI) generatif maupun gambar yang dimanipulasi secara digital. Foto harus merupakan hasil bidikan kamera asli, dengan pengolahan terbatas seperti penyesuaian pencahayaan, warna, dan ketajaman.",
+      "Karya yang diikutsertakan harus sudah dipublikasikan atau ditayangkan pada periode 1 Desember 2025 hingga 9 Desember 2026. Pengumpulan karya dibuka hingga 9 Desember 2026 pukul 23.59 WIB.",
+      "Melalui kompetisi ini, karya jurnalistik dan fotografi diharapkan tidak hanya menjadi sarana penyampaian informasi, tetapi juga jembatan untuk mendekatkan kebijakan energi dengan kehidupan masyarakat. Sebagaimana disampaikan Gita, \"Setiap karya adalah jembatan antara kebijakan dan masyarakat.\""
+    ],
+    "sumber": [
+      "Dilansir dari CNN Indonesia dan detikFinance, Kamis (12/11/2026)."
+    ]
+  },
+  {
+    "id": "remaja-tewas-dikeroyok-bandung",
+    "kategori": "Nasional",
+    "judul": "Remaja Tewas Dikeroyok di Bandung, Tiga Tersangka Lima Masih Diburu",
+    "ringkasan": "Polisi menetapkan tiga remaja sebagai tersangka pengeroyokan yang menewaskan Reza Dian Pratama (17) di Cicendo, Bandung, sementara lima orang lainnya masih diburu.",
+   "kataKunci": [ 
+      "pengeroyokan remaja",
+      "Bandung",
+      "Polrestabes Bandung",
+      "Cicendo",
+      "tersangka",
+      "Perlindungan Anak"
+    ],
+    "penulis": "Yuni Nurcahyani",
+    "tanggal": "2026-12-02",
+    "foto": "images/remaja-tewas-dikeroyok-bandung.jpg",
+    "kreditFoto": "lambeturah",
+    "utama": true,
+    "isi": [
+      "BANDUNG — Polisi menetapkan tiga remaja sebagai tersangka dalam kasus pengeroyokan yang menyebabkan seorang remaja bernama Reza Dian Pratama (17) meninggal dunia di Kecamatan Cicendo, Kota Bandung, Jawa Barat. Sementara itu, lima orang lainnya masih dalam pengejaran tim gabungan kepolisian.",
+      "Dikutip dari CNN Indonesia dalam pemberitaan Selasa (1/12/2026), ketiga tersangka masing-masing berinisial AA (16), R (17), dan R (17). Kapolrestabes Bandung Kombes Pol Imran Amir mengatakan bahwa ketiganya telah ditahan di Polrestabes Bandung untuk menjalani proses hukum lebih lanjut.",
+      "“Sudah, sudah tersangka dan ditahan. Tersangka dan sudah ditahan di Polrestabes,” ujar Imran, dikutip dari CNN Indonesia, Selasa (1/12/2026).",
+      "Berdasarkan hasil pemeriksaan sementara, ketiga tersangka diduga turut melakukan pemukulan dan tendangan terhadap korban. Polisi juga telah mengamankan sejumlah barang bukti, di antaranya botol bekas minuman keras, telepon genggam, dan tas.",
+      "Imran menjelaskan bahwa peristiwa tersebut bukan merupakan aksi perundungan atau bullying. Menurut hasil penyelidikan sementara, korban dan para terduga pelaku sebelumnya saling mengenal dan berkumpul bersama. Perselisihan terjadi setelah mereka mengonsumsi minuman keras dan tembakau sintetis.",
+      "“Bukan (bullying) ini murni mereka ini setelah menenggak minuman keras dan menghisap tembakau sintetis,” kata Imran.",
+      "Sementara itu, polisi masih memburu lima orang lainnya yang diduga terlibat dalam pengeroyokan tersebut. Tim gabungan dari Polda Jawa Barat dan Polrestabes Bandung telah diterjunkan ke luar Kota Bandung untuk mencari keberadaan mereka.",
+      "“Tim gabungan masih ada di luar, di lapangan untuk menangkap kembali ada lima tersangka yang sekarang dalam pengejaran dari pihak tim gabungan,” ujar Imran.",
+      "Selain melakukan pengejaran, penyidik juga berencana melakukan ekshumasi terhadap jenazah korban yang telah dimakamkan di Cilacap, Jawa Tengah. Langkah tersebut dilakukan untuk memastikan penyebab kematian korban melalui pemeriksaan forensik dan memperkuat alat bukti dalam proses penyidikan.",
+      "Kasat Reskrim Polrestabes Bandung AKBP Anton menyampaikan bahwa penyidik sementara menerapkan sejumlah pasal dalam penanganan perkara tersebut, yakni Pasal 262 ayat 4 juncto Pasal 458 KUHP dan/atau Pasal 80 ayat 3 juncto Pasal 76C Undang-Undang Nomor 35 Tahun 2014 tentang Perlindungan Anak.",
+      "Kasus ini masih dalam proses penyidikan. Polisi terus melakukan pengejaran terhadap lima tersangka lainnya serta mengumpulkan bukti untuk mengungkap secara menyeluruh peristiwa yang menyebabkan meninggalnya korban."
+    ],
+    "sumber": [
+      "CNN Indonesia, “Remaja Tewas Dikeroyok Teman di Bandung: 3 Tersangka, 5 Masih Buron”, 1 Desember 2026. https://www.cnnindonesia.com/nasional/20261201133138-12-1433640/remaja-tewas-dikeroyok-teman-di-bandung-3-tersangka-5-masih-buron"
+    ]
+  },
+  {
     "id": "uang-palsu-rp980-juta-diduga-untuk-biayai-demonstrasi-di-jakarta-pemilik-dijanjikan-imbalan-rp300-juta",
     "kategori": "Nasional",
     "judul": "Uang Palsu Rp980 Juta Diduga untuk Biayai Demonstrasi di Jakarta, Pemilik Dijanjikan Imbalan Rp300 Juta",
@@ -37,7 +289,6 @@ const ARTIKEL = [
     "tanggal": "2026-11-15",
     "foto": "images/uang-palsu-rp980-juta-diduga-untuk-biayai-demonstrasi-di-jakarta-pemilik-dijanjikan-imbalan-rp300-juta.jpg",
     "kreditFoto": "kompas.com",
-    "populer": true,
     "isi": [
       "BANDUNG – Kepolisian Daerah (Polda) Lampung mengungkap kasus pengiriman uang palsu senilai Rp980 juta yang diduga akan digunakan untuk membiayai aksi demonstrasi di Jakarta pada Oktober 2026. Dalam kasus tersebut, polisi menangkap seorang pria bernama Sudiono (58), yang diketahui pernah mencalonkan diri sebagai Bupati Deli Serdang pada Pilkada 2013.",
       "Dilansir dari Kompas.com, Penangkapan Sudiono dilakukan oleh tim Subdit II Fiskal, Moneter, dan Devisa (Fismondev) Ditreskrimsus Polda Lampung di sebuah tempat pangkas rambut di Medan, Sumatera Utara, pada Selasa (27/10/2026). Penangkapan tersebut merupakan hasil pengembangan dari kasus penangkapan seorang kurir bernama Azizir Wicaksono yang sebelumnya diamankan di Pelabuhan Bakauheni, Lampung Selatan.",
@@ -138,7 +389,6 @@ const ARTIKEL = [
     "tanggal": "2026-11-01",
     "foto": "images/indonesia-minta-rusia-hentikan-rekrut-wni.jpg",
     "kreditFoto": "Indonesiadefense.com",
-    "populer": true,
     "isi": [
       "BANDUNG – Pemerintah Indonesia meminta Rusia segera menghentikan perekrutan Warga Negara Indonesia (WNI) untuk bergabung dengan militer Rusia di tengah konflik yang masih berlangsung dengan Ukraina. Permintaan tersebut disampaikan melalui jalur diplomatik menyusul kabar meninggalnya seorang WNI yang diduga terlibat dalam dinas militer Rusia di medan perang Ukraina.",
       "Dikutip dari ANTARA News, Minggu (1/11/2026), Juru Bicara Kementerian Luar Negeri (Kemlu) RI, Yvonne Mewengkang, mengatakan bahwa pemerintah Indonesia telah secara resmi menyampaikan permintaan kepada Rusia agar tidak lagi merekrut WNI melalui jalur apa pun.",
@@ -189,23 +439,26 @@ const ARTIKEL = [
     "ringkasan": "Mendiktisaintek Brian Yuliarto mengajak mahasiswa penerima KIP Kuliah dan ADik menjaga motivasi belajar dan menyelesaikan pendidikan tepat waktu.",
     "kataKunci": [
       "KIP Kuliah",
-      "ADik",
+      "ADik 2026",
       "Mendiktisaintek",
+      "Motivasi Belajar",
+      "Bantuan Pendidikan",
+      "Mahasiswa",
       "Universitas Brawijaya",
-      "pendidikan tinggi"
+      "Pendidikan Tinggi"
     ],
     "penulis": "Nisa Koswara",
     "tanggal": "2026-11-11",
     "foto": "images/kip-kuliah-adik-motivasi-belajar.jpg",
     "kreditFoto": "KETIK.COM",
     "isi": [
-      "MALANG - Menteri Pendidikan Tinggi, Sains, dan Teknologi (Mendiktisaintek), Brian Yuliarto, mengajak mahasiswa penerima Kartu Indonesia Pintar (KIP) Kuliah dan Afirmasi Pendidikan Tinggi (ADik) untuk menjaga motivasi belajar dan menyelesaikan pendidikan tepat waktu. Ajakan tersebut disampaikan dalam kegiatan Mendiktisaintek Menyapa Penerima KIP Kuliah dan ADik Tahun 2026 di Universitas Brawijaya, Malang, Jawa Timur, Rabu (11/11/2026).",
-      "Brian mengatakan bahwa keterbatasan ekonomi dan latar belakang keluarga tidak seharusnya menjadi penghalang bagi mahasiswa untuk meraih cita-cita. Menurutnya, kesungguhan dan kerja keras menjadi faktor penting dalam mencapai keberhasilan.",
+      "MALANG – Menteri Pendidikan Tinggi, Sains, dan Teknologi (Mendiktisaintek), Brian Yuliarto, mengajak mahasiswa penerima Kartu Indonesia Pintar (KIP) Kuliah dan Afirmasi Pendidikan Tinggi (ADik) untuk terus menjaga motivasi belajar serta menyelesaikan pendidikan tepat waktu. Ajakan tersebut disampaikan dalam kegiatan Mendiktisaintek Menyapa Penerima KIP Kuliah dan ADik Tahun 2026 di Universitas Brawijaya, Malang, Jawa Timur.",
+      "Dilansir dari ANTARA dan laman resmi Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek), Brian menegaskan bahwa keterbatasan ekonomi maupun latar belakang keluarga bukan penghalang untuk meraih cita-cita. Menurutnya, keberhasilan dapat dicapai melalui tekad, kesungguhan, dan kerja keras.",
       "\"Latar belakang kita sedikit pun tidak mempengaruhi cita-cita kita. Yang bisa membuat kita berhasil adalah tekad kita, kesungguhan kita, dan kerja keras kita,\" ujar Brian.",
-      "Ia juga mengingatkan mahasiswa agar memanfaatkan bantuan pendidikan dengan bijak, termasuk mengelola biaya hidup sesuai kebutuhan selama menjalani perkuliahan. Apabila menghadapi kendala akademik maupun permasalahan lainnya, mahasiswa diminta untuk berkomunikasi dengan pihak perguruan tinggi.",
-      "Selain itu, Brian mendorong perguruan tinggi untuk memberikan pendampingan berkelanjutan kepada penerima KIP Kuliah dan ADik. Pendampingan tersebut diperlukan untuk menjaga motivasi mahasiswa sekaligus memantau perkembangan mereka selama masa studi.",
-      "Rektor Universitas Brawijaya, Widodo, menyampaikan bahwa kampusnya telah menerima 9.417 mahasiswa penerima KIP Kuliah dan ADik selama periode 2021–2026. Jumlah tersebut terdiri atas 9.242 penerima KIP Kuliah dan 175 penerima ADik.",
-      "Melalui program bantuan pendidikan dan pendampingan tersebut, pemerintah berharap mahasiswa dapat menyelesaikan pendidikan dengan baik serta memanfaatkan kesempatan kuliah untuk meraih masa depan yang lebih baik."
+      "Ia juga mengingatkan mahasiswa agar menggunakan bantuan biaya pendidikan dan biaya hidup secara bijak. Selain itu, mahasiswa diminta untuk berkomunikasi dengan pihak perguruan tinggi apabila menghadapi kendala selama menjalani perkuliahan.",
+      "Brian turut mendorong perguruan tinggi memberikan pendampingan berkelanjutan kepada penerima KIP Kuliah dan ADik agar motivasi serta perkembangan akademik mahasiswa tetap terjaga.",
+      "Sementara itu, Rektor Universitas Brawijaya, Widodo, menyampaikan bahwa kampusnya telah menerima 9.417 mahasiswa penerima KIP Kuliah dan ADik selama periode 2021–2026. Jumlah tersebut terdiri atas 9.242 penerima KIP Kuliah dan 175 penerima ADik.",
+      "Melalui program bantuan pendidikan tersebut, pemerintah berharap mahasiswa dapat memanfaatkan kesempatan kuliah dengan sebaik-baiknya, menyelesaikan pendidikan, serta berkontribusi bagi masyarakat."
     ],
     "sumber": []
   },
@@ -254,7 +507,6 @@ const ARTIKEL = [
     "tanggal": "2026-11-03",
     "foto": "images/viral-pemanis-buatan-stevia.jpg",
     "kreditFoto": "Kompas.com",
-    "populer": true,
     "isi": [
       "BANDUNG – Produk pemanis alami Stevia menjadi perbincangan masyarakat setelah muncul dugaan adanya kandungan pemanis buatan dalam salah satu produk stevia yang beredar di pasaran. Isu tersebut ramai dibahas di media sosial dan mendapat perhatian Badan Pengawas Obat dan Makanan (BPOM).",
       "Dikutip dari Kompas.com, Selasa (3/11/2026), stevia murni pada dasarnya dapat digunakan sebagai alternatif pengganti gula selama memenuhi standar keamanan pangan dan dikonsumsi sesuai batas yang dianjurkan.",
@@ -271,7 +523,7 @@ const ARTIKEL = [
   {
     "id": "go-kyung-pyo-tabrak-truk",
     "kategori": "Dunia",
-    "judul": "Go Kyung-pyo Tabrak Truk Saat Mengemudi dalam Kondisi Mabuk, Sejumlah Adegan TV Dipangkas",
+    "judul": "Go Kyung-pyo Terlibat Kecelakaan, Kemunculannya di TV Dibatasi",
     "ringkasan": "Aktor Korea Selatan Go Kyung-pyo mengalami kecelakaan lalu lintas saat mengemudi dalam pengaruh alkohol, dan sejumlah program TV memangkas penampilannya.",
     "kataKunci": [
       "Go Kyung-pyo",
@@ -316,7 +568,6 @@ const ARTIKEL = [
     "tanggal": "2026-11-14",
     "foto": "images/yamaha-absen-motogp-qatar-2026.jpg",
     "kreditFoto": "detikOto",
-    "utama": true,
     "isi": [
       "BANDUNG — Yamaha harus menerima konsekuensi setelah memutuskan tidak mengikuti gelaran MotoGP Qatar 2026. Meski tidak dikenai sanksi olahraga dari Federasi Balap Motor Internasional (FIM), pabrikan asal Jepang tersebut tetap mendapat sanksi finansial berupa denda berdasarkan kontrak komersial dengan Dorna.",
       "Dikutip dari detikSport dalam pemberitaan Sabtu (14/11/2026), Presiden FIM, Jorge Viegas, menjelaskan bahwa regulasi saat ini tidak mengatur hukuman olahraga bagi tim atau pembalap yang tidak mengikuti suatu seri dalam kondisi seperti yang dialami Yamaha. Pernyataan tersebut disampaikan Viegas dalam wawancara dengan media Spanyol, AS.",
@@ -368,7 +619,7 @@ const ARTIKEL = [
   {
     "id": "studi-ihdc-kognitif-siswa-sd",
     "kategori": "Kesehatan",
-    "judul": "Studi IHDC: 68,5 Persen Siswa SD di Jakarta Alami Gangguan Fungsi Kognitif Harian",
+    "judul": "Studi IHDC: Mayoritas Siswa SD Jakarta Alami Kendala Kognitif",
     "ringkasan": "Riset IHDC terhadap 1.007 siswa SD negeri di Jakarta menemukan 68,5 persen mengalami gangguan fungsi kognitif harian.",
     "kataKunci": [
       "IHDC",
