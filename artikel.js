@@ -66,7 +66,7 @@ const ARTIKEL = [
     ],
     "penulis": "Nisa Koswara",
     "tanggal": "2026-12-15",
-    "foto": "images/budaya-diskusi-yang-kian-redup-di-kalangan-mahasiswa.jpg",
+    "foto": "images nisa.jpeg",
     "kreditFoto": "istockphoto.com",
     "isi": [
       "Di lingkungan kampus, mahasiswa yang berkumpul di kantin, perpustakaan, atau ruang kelas merupakan pemandangan sehari-hari. Mereka berbincang, mengerjakan tugas, dan bertukar pesan melalui grup percakapan. Namun, apakah setiap pertemuan itu benar-benar menjadi ruang diskusi? Tidak jarang obrolan hanya berkisar pada pembagian tugas, jadwal kuliah, atau tenggat pengumpulan. Sementara itu, percakapan yang membahas gagasan, menguji pendapat, dan mempertanyakan persoalan sosial justru tidak selalu mendapat tempat. Apakah budaya diskusi di kalangan mahasiswa mulai meredup?",
@@ -112,7 +112,7 @@ const ARTIKEL = [
     ],
     "penulis": "Thatita Nathania Wijaya",
     "tanggal": "2026-12-15",
-    "foto": "images/who-dan-kemenkes-perkuat-kesiapsiagaan-indonesia-hadapi-ancaman-polio.jpg",
+    "foto": "images nata.jpeg",
     "kreditFoto": "Pinterest",
     "isi": [
       "BANDUNG, 15 Desember 2026 – Kementerian Kesehatan bersama World Health Organization (WHO) memperkuat kesiapsiagaan Indonesia dalam menghadapi kemungkinan penyebaran virus polio melalui latihan simulasi penanganan kejadian luar biasa. Kegiatan yang melibatkan sejumlah instansi kesehatan dan PT Bio Farma tersebut menjadi upaya untuk memastikan respons dapat dilakukan secara cepat dan terkoordinasi apabila terjadi keadaan darurat.",
