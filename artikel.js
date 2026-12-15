@@ -49,7 +49,7 @@ const ARTIKEL = [
       "Pada akhirnya, sekolah seharusnya menjadi tempat seseorang merasa aman untuk belajar dan bertumbuh, bukan tempat yang justru menghadirkan ketakutan. Jangan sampai tindakan merendahkan orang lain dianggap sebagai sesuatu yang biasa hanya karena dilakukan atas nama pertemanan atau candaan. Sebab, tidak ada satu pun alasan yang dapat membenarkan tindakan kekerasan terhadap sesama manusia."
     ],
     "sumber": []
-  },
+   },
     {
     "id": "budaya-diskusi-yang-kian-redup-di-kalangan-mahasiswa",
     "kategori": "Opini",
@@ -66,7 +66,7 @@ const ARTIKEL = [
     ],
     "penulis": "Nisa Koswara",
     "tanggal": "2026-12-15",
-    "foto": "images nisa.jpeg",
+    "foto": "budaya-diskusi-yang-kian-redup-di-kalangan-mahasiswa-jpg.jpeg",
     "kreditFoto": "istockphoto.com",
     "isi": [
       "Di lingkungan kampus, mahasiswa yang berkumpul di kantin, perpustakaan, atau ruang kelas merupakan pemandangan sehari-hari. Mereka berbincang, mengerjakan tugas, dan bertukar pesan melalui grup percakapan. Namun, apakah setiap pertemuan itu benar-benar menjadi ruang diskusi? Tidak jarang obrolan hanya berkisar pada pembagian tugas, jadwal kuliah, atau tenggat pengumpulan. Sementara itu, percakapan yang membahas gagasan, menguji pendapat, dan mempertanyakan persoalan sosial justru tidak selalu mendapat tempat. Apakah budaya diskusi di kalangan mahasiswa mulai meredup?",
@@ -95,8 +95,8 @@ const ARTIKEL = [
       "Kampus yang hidup bukan hanya kampus yang dipenuhi aktivitas, melainkan kampus yang memberi ruang bagi pertukaran gagasan. Mahasiswa tidak harus selalu memiliki jawaban, tetapi perlu memiliki keberanian untuk bertanya. Sebab, pendidikan bukan sekadar proses mengisi pikiran dengan pengetahuan, melainkan juga melatih keberanian untuk berpikir, menyampaikan alasan, dan menghargai perbedaan."
     ],
     "sumber": []
-  },
-{
+   },
+    {
     "id": "who-dan-kemenkes-perkuat-kesiapsiagaan-indonesia-hadapi-ancaman-polio",
     "kategori": "Kesehatan",
     "judul": "WHO dan Kemenkes Perkuat Kesiapsiagaan Indonesia Hadapi Ancaman Polio",
@@ -112,7 +112,7 @@ const ARTIKEL = [
     ],
     "penulis": "Thatita Nathania Wijaya",
     "tanggal": "2026-12-15",
-    "foto": "images nata.jpeg",
+    "foto": "who-dan-kemenkes-perkuat-kesiapsiagaan-indonesia-hadapi-ancaman-polio.jpg.jpeg",
     "kreditFoto": "Pinterest",
     "isi": [
       "BANDUNG, 15 Desember 2026 – Kementerian Kesehatan bersama World Health Organization (WHO) memperkuat kesiapsiagaan Indonesia dalam menghadapi kemungkinan penyebaran virus polio melalui latihan simulasi penanganan kejadian luar biasa. Kegiatan yang melibatkan sejumlah instansi kesehatan dan PT Bio Farma tersebut menjadi upaya untuk memastikan respons dapat dilakukan secara cepat dan terkoordinasi apabila terjadi keadaan darurat.",
