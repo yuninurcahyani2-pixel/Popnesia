@@ -7,7 +7,7 @@
 // Penjelasan kolom:
 //   id          : nama unik tanpa spasi (huruf kecil dan tanda -)
 //   kategori    : Nasional, Daerah, Politik, Ekonomi, Pendidikan, Kesehatan,
-//                 Dunia, Olahraga, Editorial, Feature, atau Hiburan
+//                 Dunia, Olahraga, Opini & Editorial, Feature, atau Hiburan
 //   tanggal     : format TAHUN-BULAN-TANGGAL, contoh "2026-10-19"
 //   diunggah    : (opsional) tanggal diunggah ke website, contoh "2026-10-20". Bila diisi, "x yang lalu" dan urutan berita mengikuti tanggal ini
 //   waktu       : (opsional) jam terbit WIB, contoh "2026-10-19T14:30" agar tampil "3 jam yang lalu"
@@ -47,6 +47,82 @@ const ARTIKEL = [
       "Di sisi lain, masyarakat juga perlu berhenti menganggap bullying sebagai persoalan sepele. Tidak seharusnya penderitaan seseorang dijadikan bahan hiburan, apalagi direkam dan disebarluaskan melalui media sosial. Perlu ada keberanian untuk melaporkan tindakan perundungan, bukan justru diam atau ikut menertawakannya.",
       "Kasus yang menimpa Silva seharusnya menjadi peringatan bagi semua pihak bahwa kekerasan tidak boleh dinormalisasi dalam kehidupan remaja. Penanganan bullying tidak cukup hanya dengan memberikan hukuman setelah korban berjatuhan. Pencegahan, pengawasan, pendidikan karakter, serta keberpihakan terhadap korban harus menjadi perhatian utama.",
       "Pada akhirnya, sekolah seharusnya menjadi tempat seseorang merasa aman untuk belajar dan bertumbuh, bukan tempat yang justru menghadirkan ketakutan. Jangan sampai tindakan merendahkan orang lain dianggap sebagai sesuatu yang biasa hanya karena dilakukan atas nama pertemanan atau candaan. Sebab, tidak ada satu pun alasan yang dapat membenarkan tindakan kekerasan terhadap sesama manusia."
+    ],
+    "sumber": []
+  },
+    {
+    "id": "budaya-diskusi-yang-kian-redup-di-kalangan-mahasiswa",
+    "kategori": "Opini",
+    "judul": "Budaya Diskusi yang Kian Redup di Kalangan Mahasiswa",
+    "ringkasan": "Budaya diskusi di kalangan mahasiswa dinilai mulai meredup karena hambatan psikologis, dinamika kelas, hingga pola komunikasi digital yang serba singkat, sehingga kampus perlu menghidupkan kembali tradisi dialog kritis.",
+    "kataKunci": [
+      "budaya diskusi",
+      "mahasiswa",
+      "tradisi intelektual",
+      "ruang digital",
+      "berpikir kritis",
+      "dialog kampus",
+      "partisipasi mahasiswa"
+    ],
+    "penulis": "Nisa Koswara",
+    "tanggal": "2026-12-15",
+    "foto": "images/budaya-diskusi-yang-kian-redup-di-kalangan-mahasiswa.jpg",
+    "kreditFoto": "istockphoto.com",
+    "isi": [
+      "Di lingkungan kampus, mahasiswa yang berkumpul di kantin, perpustakaan, atau ruang kelas merupakan pemandangan sehari-hari. Mereka berbincang, mengerjakan tugas, dan bertukar pesan melalui grup percakapan. Namun, apakah setiap pertemuan itu benar-benar menjadi ruang diskusi? Tidak jarang obrolan hanya berkisar pada pembagian tugas, jadwal kuliah, atau tenggat pengumpulan. Sementara itu, percakapan yang membahas gagasan, menguji pendapat, dan mempertanyakan persoalan sosial justru tidak selalu mendapat tempat. Apakah budaya diskusi di kalangan mahasiswa mulai meredup?",
+      "Pertanyaan tersebut penting karena perguruan tinggi tidak semestinya hanya menjadi tempat mahasiswa menerima materi, mengerjakan tugas, lalu mengejar nilai. Kampus juga merupakan ruang intelektual untuk menguji pengetahuan melalui dialog. Di dalamnya, mahasiswa belajar mengemukakan alasan, mendengarkan pandangan berbeda, menyusun argumen, dan mengakui ketika pendapatnya perlu diperbaiki. Diskusi bukan sekadar metode pembelajaran, melainkan bagian dari pembentukan sikap kritis dan tanggung jawab akademik.",
+      "Diskusi Bukan Sekadar Berbicara",
+      "Budaya diskusi tidak dapat diukur hanya dari seberapa sering mahasiswa berbicara di kelas. Diskusi yang sehat membutuhkan pertukaran gagasan yang setara, alasan yang dapat diuji, serta kesediaan untuk mendengarkan. Mahasiswa yang banyak berbicara belum tentu sedang berdiskusi apabila ia tidak memberi ruang kepada orang lain. Sebaliknya, mahasiswa yang mengajukan satu pertanyaan sederhana dapat membuka pembahasan yang lebih mendalam.",
+      "Dalam kehidupan akademik, perbedaan pendapat seharusnya tidak dianggap sebagai ancaman. Justru dari perbedaan itulah mahasiswa dapat melihat persoalan dari sudut pandang yang lebih luas. Ketika suatu gagasan dipertanyakan, yang sedang diuji bukan harga diri orang yang menyampaikannya, melainkan kekuatan alasan di balik gagasan tersebut. Karena itu, diskusi membutuhkan sikap terbuka, bukan keinginan untuk selalu menang.",
+      "Mengapa Mahasiswa Memilih Diam?",
+      "Salah satu hambatan yang kerap muncul adalah rasa takut dinilai. Sebagian mahasiswa khawatir pertanyaannya dianggap tidak bermutu, pendapatnya ditertawakan, atau jawabannya disanggah di hadapan teman-teman. Ada pula yang merasa belum cukup menguasai materi sehingga memilih diam. Padahal, ruang diskusi justru diperlukan karena pengetahuan seseorang tidak pernah selesai. Bertanya bukan tanda ketidakmampuan, melainkan langkah untuk memahami.",
+      "Faktor lain datang dari suasana kelas. Jika pembelajaran terlalu berpusat pada dosen, kesempatan mahasiswa untuk mengembangkan argumen bisa menjadi terbatas. Hal serupa terjadi ketika forum didominasi oleh beberapa orang yang lebih percaya diri, sedangkan mahasiswa lain hanya menjadi pendengar. Dalam kondisi seperti itu, diskusi berubah menjadi aktivitas segelintir peserta, bukan proses belajar bersama.",
+      "Penelitian F. D. Lintong mengenai partisipasi mahasiswa dalam diskusi kelas pada Program Studi PPKn Universitas Cenderawasih menyoroti adanya kecenderungan partisipasi pasif dalam konteks yang diteliti. Temuan pada satu lingkungan akademik tentu tidak dapat digeneralisasi untuk seluruh mahasiswa Indonesia. Namun, penelitian tersebut menjadi pengingat bahwa partisipasi dalam diskusi perlu dibangun melalui suasana kelas yang mendorong mahasiswa merasa aman untuk bertanya dan menyampaikan pendapat.",
+      "Ruang Digital: Ramai Berkomentar, Minim Berdialog",
+      "Perkembangan media digital turut mengubah cara mahasiswa bertukar informasi. Grup WhatsApp, forum daring, dan media sosial memungkinkan percakapan berlangsung tanpa harus bertemu secara langsung. Akan tetapi, kemudahan berkomunikasi tidak otomatis menghasilkan diskusi yang mendalam. Percakapan dapat berhenti pada membagikan tautan, memberi reaksi singkat, atau menyampaikan pendapat tanpa memeriksa informasi yang menjadi dasarnya.",
+      "Marshall McLuhan melalui gagasan “the medium is the message” mengingatkan bahwa medium komunikasi ikut membentuk cara manusia berinteraksi. Dalam konteks mahasiswa, ruang digital dapat memperluas kesempatan berdiskusi, tetapi juga mendorong komunikasi serba cepat dan singkat. Tantangannya bukan menolak teknologi, melainkan menggunakannya untuk memperdalam pembahasan: memeriksa sumber, mengajukan pertanyaan, dan menanggapi argumen secara bertanggung jawab.",
+      "Dengan demikian, persoalan budaya diskusi bukan semata-mata karena mahasiswa terlalu sering menggunakan gawai. Persoalan yang lebih mendasar adalah kebiasaan berkomunikasi yang belum selalu diarahkan pada pertukaran pengetahuan. Ramai di ruang digital tidak selalu berarti terjadi dialog. Diskusi membutuhkan kesediaan membaca, memahami konteks, dan memberi tanggapan yang relevan.",
+      "Dialog yang Bebas dari Dominasi",
+      "Pemikiran Jürgen Habermas tentang tindakan komunikatif dapat digunakan untuk melihat pentingnya dialog dalam kehidupan kampus. Dalam komunikasi yang ideal, peserta memiliki kesempatan untuk menyampaikan pandangan, menguji klaim, dan mencapai pemahaman melalui alasan, bukan tekanan atau dominasi. Prinsip ini relevan bagi ruang kelas: mahasiswa tidak seharusnya takut berbicara hanya karena berbeda pendapat dengan teman atau dosen.",
+      "Kampus tentu memiliki struktur akademik dan dosen memiliki tanggung jawab mengarahkan pembelajaran. Namun, kewenangan tersebut tidak semestinya menutup ruang pertanyaan. Otoritas keilmuan justru dapat menjadi dasar untuk membimbing mahasiswa menyusun argumen yang lebih kuat. Dosen bukan hanya penyampai pengetahuan, melainkan juga fasilitator dialog yang membantu mahasiswa mengembangkan cara berpikir.",
+      "Penelitian Winda Diniyanti, Urai Salam, dan Eni Rosnija tentang sesi diskusi antarmahasiswa dalam seminar desain penelitian menunjukkan bahwa kegiatan bertanya dan menanggapi dapat menjadi ruang munculnya unsur berpikir kritis, seperti menafsirkan, mengevaluasi, menyimpulkan, dan menjelaskan informasi. Artinya, diskusi yang dirancang dengan baik dapat membantu mahasiswa mengembangkan kemampuan yang tidak cukup diperoleh hanya dengan mendengarkan penjelasan.",
+      "Menghidupkan Kembali Tradisi Intelektual",
+      "Menghidupkan budaya diskusi tidak cukup dilakukan dengan imbauan agar mahasiswa lebih aktif. Kampus perlu membangun suasana yang memungkinkan partisipasi berlangsung secara merata. Dosen dapat menggunakan pertanyaan pemantik, diskusi kelompok kecil, debat terarah, atau sesi tanggapan bergiliran. Cara ini memberi kesempatan kepada mahasiswa yang biasanya diam untuk mulai terlibat tanpa harus langsung berbicara di hadapan seluruh kelas.",
+      "Mahasiswa juga perlu mengambil bagian. Membaca materi sebelum perkuliahan, mengikuti isu yang relevan, memeriksa kredibilitas sumber, dan menyiapkan pertanyaan merupakan langkah sederhana untuk membangun diskusi yang bermutu. Ketika berbeda pendapat, mahasiswa perlu belajar mengkritik gagasan tanpa merendahkan orang yang menyampaikannya. Tujuan diskusi bukan mempermalukan lawan bicara, melainkan memperjelas persoalan.",
+      "Selain ruang kelas, organisasi kemahasiswaan, komunitas baca, perpustakaan, dan forum lintas program studi dapat menjadi tempat bertemunya gagasan. Kegiatan diskusi tidak harus selalu berbentuk seminar formal. Obrolan terarah mengenai isu kampus, bedah buku, forum film, atau diskusi publik juga dapat menumbuhkan kebiasaan berpikir kritis. Yang terpenting, kegiatan tersebut tidak berhenti sebagai agenda seremonial, tetapi berlangsung secara konsisten dan terbuka bagi beragam pandangan.",
+      "Kampus Harus Menjadi Ruang Bertukar Gagasan",
+      "Pada akhirnya, budaya diskusi tidak akan tumbuh hanya karena kampus memiliki ruang kelas, perpustakaan, atau organisasi mahasiswa. Budaya itu hidup ketika mahasiswa berani bertanya, dosen bersedia mendengarkan, dan perbedaan pandangan diperlakukan sebagai bagian wajar dari proses belajar. Jika mahasiswa hanya dibiasakan menerima informasi tanpa menguji dan mempertanyakannya, pendidikan tinggi berisiko kehilangan salah satu fungsi pentingnya: membentuk manusia yang mampu berpikir mandiri.",
+      "Kampus yang hidup bukan hanya kampus yang dipenuhi aktivitas, melainkan kampus yang memberi ruang bagi pertukaran gagasan. Mahasiswa tidak harus selalu memiliki jawaban, tetapi perlu memiliki keberanian untuk bertanya. Sebab, pendidikan bukan sekadar proses mengisi pikiran dengan pengetahuan, melainkan juga melatih keberanian untuk berpikir, menyampaikan alasan, dan menghargai perbedaan."
+    ],
+    "sumber": []
+  },
+{
+    "id": "who-dan-kemenkes-perkuat-kesiapsiagaan-indonesia-hadapi-ancaman-polio",
+    "kategori": "Kesehatan",
+    "judul": "WHO dan Kemenkes Perkuat Kesiapsiagaan Indonesia Hadapi Ancaman Polio",
+    "ringkasan": "Kemenkes bersama WHO menggelar latihan simulasi penanganan KLB polio di Bandung bersama PT Bio Farma dan instansi kesehatan guna memperkuat kesiapsiagaan darurat.",
+    "kataKunci": [
+      "polio",
+      "WHO Indonesia",
+      "Kementerian Kesehatan",
+      "PT Bio Farma",
+      "kesiapsiagaan",
+      "simulasi KLB",
+      "vaksin polio"
+    ],
+    "penulis": "Thatita Nathania Wijaya",
+    "tanggal": "2026-12-15",
+    "foto": "images/who-dan-kemenkes-perkuat-kesiapsiagaan-indonesia-hadapi-ancaman-polio.jpg",
+    "kreditFoto": "Pinterest",
+    "isi": [
+      "BANDUNG, 15 Desember 2026 – Kementerian Kesehatan bersama World Health Organization (WHO) memperkuat kesiapsiagaan Indonesia dalam menghadapi kemungkinan penyebaran virus polio melalui latihan simulasi penanganan kejadian luar biasa. Kegiatan yang melibatkan sejumlah instansi kesehatan dan PT Bio Farma tersebut menjadi upaya untuk memastikan respons dapat dilakukan secara cepat dan terkoordinasi apabila terjadi keadaan darurat.",
+      "Dilansir dari laman resmi World Health Organization (WHO) Indonesia pada 15 Desember 2026, latihan simulasi tersebut diselenggarakan di Bandung pada 27 hingga 29 Oktober 2026. Lebih dari 40 peserta dari Kementerian Kesehatan, dinas kesehatan, laboratorium polio nasional, serta PT Bio Farma mengikuti skenario yang dirancang menyerupai situasi nyata. Rangkaian latihan mencakup penyampaian peringatan, pengujian sampel, hingga penyampaian informasi kepada media.",
+      "Indonesia telah dinyatakan bebas polio sejak 2014. Meski demikian, pemerintah tetap perlu menyiapkan langkah antisipasi terhadap berbagai kemungkinan, termasuk apabila virus polio secara tidak sengaja terlepas dari fasilitas penyimpanan. PT Bio Farma menjadi fasilitas di Indonesia yang memperoleh kewenangan untuk menyimpan virus polio guna mendukung produksi vaksin.",
+      "Petugas keselamatan hayati PT Bio Farma, Muhamad Fakhrurrozi, menyampaikan bahwa sertifikasi pengamanan yang telah diperoleh perusahaan bukan berarti upaya perlindungan dapat berhenti. Menurutnya, latihan bersama otoritas kesehatan diperlukan agar setiap pihak memahami peran masing-masing dan masyarakat dapat menerima informasi yang jelas serta akurat.",
+      "Ketua Tim Kerja Surveilans Penyakit yang Dapat Dicegah dengan Imunisasi dan Kejadian Ikutan Pasca-Imunisasi Kementerian Kesehatan, dr. Sherli Karolina, MKM, menegaskan bahwa kesiapsiagaan harus dibangun sebelum keadaan darurat terjadi. Melalui simulasi, berbagai pihak dapat mengidentifikasi kekurangan dalam prosedur dan menyepakati langkah perbaikan.",
+      "Selain kesiapan teknis, koordinasi antarlembaga dan komunikasi publik juga menjadi perhatian dalam latihan tersebut. WHO menilai keputusan dalam situasi darurat harus dapat diambil dengan cepat dan segera dilaksanakan. Informasi yang tepat kepada masyarakat juga dibutuhkan agar tidak menimbulkan kebingungan ketika menghadapi situasi krisis.",
+      "Setelah kegiatan berlangsung, para peserta mengidentifikasi sejumlah aspek yang masih perlu diperkuat, antara lain koordinasi, prosedur kedaruratan, dan komunikasi kepada publik. Kementerian Kesehatan selanjutnya akan menyusun prosedur nasional untuk pelaporan serta penanganan insiden, sekaligus menyiapkan materi informasi publik yang dapat digunakan apabila diperlukan.",
+      "Dinas Kesehatan Provinsi Jawa Barat dan Dinas Kesehatan Kota Bandung juga merencanakan langkah kesiapsiagaan bersama PT Bio Farma. Melalui penguatan koordinasi dan latihan berkelanjutan, Indonesia diharapkan mampu merespons potensi keadaan darurat kesehatan dengan lebih sigap sehingga status bebas polio dapat terus dipertahankan."
     ],
     "sumber": []
   },
